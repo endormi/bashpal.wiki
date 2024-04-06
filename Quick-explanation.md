@@ -1,0 +1,3 @@
+I am using this Wiki to quickly explain why I decided to create the `bashpal` package more broadly than in the `README`.
+
+I really enjoy using aliases and PATHs and I suggest it to people so I wanted to create something that would make it fast and very easy-to-use. So for the longest time, I kept using `tilux` to create aliases and PATHs which was fine except it took a while considering how many I created. Whenever I create CLI script, I use a PATH to have the ability to use it from any location and yes.. I am aware of adding it to `usr/bin/<script>` does the same thing. I still want to keep the `/usr/bin` stricly for debian packages, such as this :D.
